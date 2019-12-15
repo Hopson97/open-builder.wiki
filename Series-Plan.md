@@ -1,2 +1,20 @@
 List of stuff I have planned for the series.
 
+This is not a definitive list, but rather things to create for the videos, and so there is a lot more to do outside of this list.
+
+# To do
+
+* Terrain generation
+* Biomes
+* Health
+* Scripting engine integration
+* Mobs
+* Farming
+* Crafting?
+* Structure generation support
+
+# Done
+
+* Basic rendering
+* First person camera
+* Chunk rendering
