@@ -12,7 +12,7 @@ Please use the links below:
 
 ### Download SFML and GLM
 
-These are required for the project, and usually can be downloaded via your distrobutions
+These are required for the project, and usually can be downloaded via your distributions
 
 ```sh
 sudo apt install libsfml-dev libglm-dev
