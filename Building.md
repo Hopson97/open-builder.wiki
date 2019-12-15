@@ -1,6 +1,4 @@
-# Building
-
-## Windows [Visual Studio]
+# Windows [Visual Studio]
 
 Please use the links below:
 
@@ -8,9 +6,9 @@ Please use the links below:
 
 [Running the Unit Tests With Visual Studio](https://github.com/Hopson97/open-builder/wiki/Unit-Tests-Setup-(Visual-Studio))
 
-## Linux
+# Linux
 
-### Libraries
+## Libraries
 
 These are required for the project, and usually can be downloaded via your distributions
 
@@ -24,7 +22,7 @@ If not, then you can download them from the website:
 
 [GLM Download](https://github.com/g-truc/glm/tags)
 
-### Build and Run
+## Building
 
 To build, at the root of the project:
 
