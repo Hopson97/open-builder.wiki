@@ -24,6 +24,13 @@ If not, then you can download them from the website:
 
 ## Building
 
+First clone the project and `cd`:
+
+```sh
+git clone https://github.com/Hopson97/open-builder.git
+cd open-builder
+```
+
 To build, at the root of the project:
 
 ```sh
