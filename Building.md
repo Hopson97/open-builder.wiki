@@ -4,13 +4,13 @@
 
 Please use the links below:
 
-[Build With Visual Studio](https://github.com/Hopson97/open-builder/blob/9b6c7c83fb1331fa8740ad12d6df9390d5b31c0c/docs/Build_With_Visual_Studio.md)
+[Build With Visual Studio](https://github.com/Hopson97/open-builder/wiki/Building-(Visual-Studio))
 
-[Running the Unit Tests With Visual Studio](https://github.com/Hopson97/open-builder/blob/9b6c7c83fb1331fa8740ad12d6df9390d5b31c0c/docs/Visual_Studio_Unit_Tests.md)
+[Running the Unit Tests With Visual Studio](https://github.com/Hopson97/open-builder/wiki/Unit-Tests-Setup-(Visual-Studio))
 
 ## Linux
 
-### Download SFML and GLM
+### Libraries
 
 These are required for the project, and usually can be downloaded via your distributions
 
