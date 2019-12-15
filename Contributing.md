@@ -6,7 +6,7 @@ As they are for the series, I will not be accepting pull requests for them. For 
 
 **[Plan For The Series](https://github.com/Hopson97/open-builder/wiki/Series-Plan)**
 
-Most other things are fine though :)
+Most other things are probably fine though
 
 # Contributing
 
