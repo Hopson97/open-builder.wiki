@@ -2,7 +2,9 @@
 
 As this project is being created as part of a [series](TO DO PUT LINK HERE), there are certain things I would like to implement myself for it.
 
-For a list of planned features for the series, please check the list [here](https://github.com/Hopson97/open-builder/wiki/Series-Plan)
+For a list of planned features for the series, please check the list here: 
+
+**[Plan For The Series](https://github.com/Hopson97/open-builder/wiki/Series-Plan)**
 
 
 
