@@ -6,3 +6,14 @@ OB is an open-sourced "voxel" sandbox game (aka Minecraft-like), created as hobb
 
 There is also a YouTube series where I show the creation process for it, which can be found [here](TO DO: PUT LINK HERE).
 
+# Contributing
+
+I am open to most contributions to this project, big or small! 
+
+Please check the contribution guide if you wish to be a part of this project.
+
+**[Contribution Guide](https://github.com/Hopson97/open-builder/wiki/Contributing)
+
+# Plan
+
+The plan for things to implement for the YouTube series can be found [here](https://github.com/Hopson97/open-builder/wiki/Series-Plan)
