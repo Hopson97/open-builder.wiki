@@ -12,7 +12,7 @@ I am open to most contributions to this project, big or small!
 
 Please check the contribution guide if you wish to be a part of this project.
 
-**[Contribution Guide](https://github.com/Hopson97/open-builder/wiki/Contributing)
+**[Contribution Guide](https://github.com/Hopson97/open-builder/wiki/Contributing)**
 
 # Plan
 
