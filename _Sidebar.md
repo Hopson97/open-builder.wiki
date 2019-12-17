@@ -1,4 +1,4 @@
-# Open Builder Wiki
+# Pages
 
 ## Overview
 
