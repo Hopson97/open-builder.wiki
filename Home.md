@@ -8,7 +8,7 @@ There is also a YouTube series where I show the creation process for it, which c
 
 # Contributing
 
-I am open to most contributions to this project, big or small! 
+I am open to contributions to this project, big or small, and most contributions will also get featured in the series!
 
 Please check the contribution guide if you wish to be a part of this project.
 
