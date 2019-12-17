@@ -1,0 +1,1 @@
+This article will explain what each folder (And some files) do, and how it all fits together.
