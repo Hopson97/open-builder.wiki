@@ -1,6 +1,6 @@
 # Preface
 
-As this project is being created as part of a [series](TO DO PUT LINK HERE), there are certain things I would like to implement myself for it. 
+As this project is being created as part of a [series](https://www.youtube.com/watch?v=4Rg1RriQZ9Q&list=PLMZ_9w2XRxiYb-ewSron6jd2fC1UHbDbJ&index=2&t=0s), there are certain things I would like to implement myself for it. 
 
 As they are for the series, I will not be accepting pull requests for them. For a list of planned features for the series, please look here: 
 
