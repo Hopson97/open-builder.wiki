@@ -14,6 +14,10 @@ Please check the contribution guide if you wish to be a part of this project.
 
 **[Contribution Guide](https://github.com/Hopson97/open-builder/wiki/Contributing)**
 
+You may also find this article useful in understanding how the project fits together:
+
+**[Project/ Code Structure](https://github.com/Hopson97/open-builder/wiki/Code-Structure)**
+
 # Plan
 
 The plan for things to implement for the YouTube series can be found [here](https://github.com/Hopson97/open-builder/wiki/Series-Plan)
