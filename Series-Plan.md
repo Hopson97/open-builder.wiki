@@ -4,6 +4,7 @@ This is not a definitive list, but rather things to create for the videos, and s
 
 # To do
 
+* Breaking/ Removing blocks
 * Texture arrays or texture atlas (To allow multiple textures on a block)
 * Terrain generation
 * Biomes
