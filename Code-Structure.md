@@ -8,6 +8,6 @@ This article will explain what each folder (And some files) do, and how it all f
 | [deps](https://github.com/Hopson97/open-builder/tree/master/deps)                   | Dependencies, where some third-party libraries live such as  enet(networking library) and  glad (opengl loader) can be found |
 | [res](https://github.com/Hopson97/open-builder/tree/master/res`)                    | Resources for the game, such as textures, sounds, etc     
 |[scripts](https://github.com/Hopson97/open-builder/tree/master/scripts)|.bat and .sh files for convenience, such as `build.sh` for running cmake and building the code|
-|[shaders](https://github.com/Hopson97/open-builder/tree/master/shaders)| OpenGL Shaders|
-|[src](https://github.com/Hopson97/open-builder/tree/master/src)| Project source code|
+|[shaders](https://github.com/Hopson97/open-builder/tree/master/shaders)| OpenGL Shaders for the game |
+|[src](https://github.com/Hopson97/open-builder/tree/master/src)| Project source code, detailed explanation below|
 |[tests](https://github.com/Hopson97/open-builder/tree/master/tests)| Catch2 Unit Tests|
