@@ -1,6 +1,8 @@
 This article will explain what each folder (And some files) do, and how it all fits together.
 
-# Overview
+As the project is in very early stages, it is uncertain where relations will be between different classes in the code, and so there are a a few classes with multiple responsibilities, which could later get split out (if needed, for now it should be ok).
+
+## Overview
 
 | Folder                                                                              | Explanation                                                                                                                  |
 |-------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|
@@ -11,3 +13,24 @@ This article will explain what each folder (And some files) do, and how it all f
 |[shaders](https://github.com/Hopson97/open-builder/tree/master/shaders)| OpenGL Shaders for the game |
 |[src](https://github.com/Hopson97/open-builder/tree/master/src)| Project source code, detailed explanation below|
 |[tests](https://github.com/Hopson97/open-builder/tree/master/tests)| Catch2 Unit Tests|
+
+# Source Code Structure
+
+All code starts from src/main.cpp
+
+By default, this will start a localhost server, and also will launch the client which will connect to it.
+
+## Client
+
+What the player sees and interacts with, connects to the server
+
+The "entry point" can be found in **[client_engine.cpp](https://github.com/Hopson97/open-builder/blob/master/src/client/client_engine.cpp)**, which is where the main loop for the client code is.
+
+The majority of the client logic can be found in **[https://github.com/Hopson97/open-builder/blob/master/src/client/gameplay.cpp](https://github.com/Hopson97/open-builder/blob/master/src/client/gameplay.cpp)**, which is called from the main loop via the `handleInput`, `update`, and `render` functions. The class is also responsible for sending and receiving packets from the server. The game state is initilized using an `init` function rather than a constructor, because the order in which different things are initialized is very important (especially when it comes to networking and opengl code).
+
+The **[`gl`](https://github.com/Hopson97/open-builder/tree/master/src/client/gl)** folder has abstractions around OpenGL objects such as vertex buffers, textures etc
+
+The **[input](https://github.com/Hopson97/open-builder/tree/master/src/client/input)** is self explanitory
+
+The **[world](https://github.com/Hopson97/open-builder/tree/master/src/client/world)** folder is for stuff relating to the gameplay, for now this is creating a mesh for chunks for use in rendering.
+
