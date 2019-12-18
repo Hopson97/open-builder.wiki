@@ -1,4 +1,4 @@
-This article will explain what each folder (And some files) do, and how it all fits together.
+This article is a quick overview what each folder (And some files) do, and how it all fits together.
 
 As the project is in very early stages, it is uncertain where relations will be between different classes in the code, and so there are a a few classes with multiple responsibilities, which could later get split out (if needed, for now it should be ok).
 
@@ -33,4 +33,20 @@ The **[`gl`](https://github.com/Hopson97/open-builder/tree/master/src/client/gl)
 The **[`input`](https://github.com/Hopson97/open-builder/tree/master/src/client/input)** is self explanitory
 
 The **[`world`](https://github.com/Hopson97/open-builder/tree/master/src/client/world)** folder is for stuff relating to the gameplay, for now this is creating a mesh for chunks for use in rendering.
+
+## Common
+
+For common functionality between the client and the server.
+
+The **[`network`](https://github.com/Hopson97/open-builder/tree/master/src/common/common/network)** contains `NetworkHost`, which is a base class for both server and client. This uses the enet library for reliable UDP communications.
+
+The **[`net_command.cpp`](https://github.com/Hopson97/open-builder/blob/master/src/common/common/network/net_command.h)** contains the protocol for networking. ClientCommand is for the server sending commands to client, and ServerCommand is for the client sending commands to the server.
+
+TODO: Create a network protocol article
+
+The **[`world`](https://github.com/Hopson97/open-builder/tree/master/src/common/common/world)** folder has all the world code, such as the chunk logic etc
+
+
+
+
 
