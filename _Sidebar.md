@@ -18,5 +18,5 @@
 
 [Contributing](https://github.com/Hopson97/open-builder/wiki/Contributing)
 
-[Code/ Project Structure ](https://github.com/Hopson97/open-builder/wiki/Code-Structure)
+[Project Structure ](https://github.com/Hopson97/open-builder/wiki/Project-Structure)
 
