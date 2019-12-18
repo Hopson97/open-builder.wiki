@@ -46,6 +46,20 @@ TODO: Create a network protocol article
 
 The **[`world`](https://github.com/Hopson97/open-builder/tree/master/src/common/common/world)** folder has all the world code, such as the chunk logic etc
 
+## Server
+
+The game server. 
+
+The entry point and main loop for the server is found in **[`server_engine.cpp`](https://github.com/Hopson97/open-builder/blob/master/src/server/server_engine.cpp)**.
+
+It creates a server, and calls `tick` and `sendPackets` on it once every "server tick".
+
+
+The main server logic is found in **[`server.cpp`](https://github.com/Hopson97/open-builder/blob/master/src/server/network/server.cpp). It is where all the players connected to the server are stored, as well as all the world data, packet handling etc.
+
+World/ Terrain generation can be found in the **[`world`](https://github.com/Hopson97/open-builder/tree/master/src/server/world)** folder.
+
+
 
 
 
