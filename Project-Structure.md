@@ -20,6 +20,20 @@ All code starts from src/main.cpp
 
 By default, this will start a localhost server, and also will launch the client which will connect to it.
 
+## The "Game Loop"
+
+Every game has main loops, this game has two: One for the server and one for the client.
+
+Looking at these is probably a good start in understanding how this project works.
+
+The **Client Main Loop** can be found in **[`client_engine.cpp`](https://github.com/Hopson97/open-builder/blob/master/src/client/client_engine.cpp)**.
+
+The **Server Main Loop** can be found in **[`server_engine.cpp`](https://github.com/Hopson97/open-builder/blob/master/src/server/server_engine.cpp)**.
+
+Both of these functions also act as the entry point for the client and server respectively. 
+
+
+
 ## Client
 
 What the player sees and interacts with, connects to the server
