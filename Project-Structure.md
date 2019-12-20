@@ -26,7 +26,11 @@ What the player sees and interacts with, connects to the server
 
 The "entry point" can be found in **[`client_engine.cpp`](https://github.com/Hopson97/open-builder/blob/master/src/client/client_engine.cpp)**, which is where the main loop for the client code is.
 
-The majority of the client logic can be found in **[`gameplay.cpp`](https://github.com/Hopson97/open-builder/blob/master/src/client/gameplay.cpp)**, which is called from the main loop via the `handleInput`, `update`, and `render` functions. The class is also responsible for sending and receiving packets from the server. The game state is initilized using an `init` function rather than a constructor, because the order in which different things are initialized is very important (especially when it comes to networking and opengl code).
+The majority of the client logic can be found in **[`gameplay.cpp`](https://github.com/Hopson97/open-builder/blob/master/src/client/gameplay.cpp)**, which is called from the main loop via the `handleInput`, `update`, and `render` functions. The game state is initialized using an `init` function rather than a constructor, because the order in which different things are initialized is very important (especially when it comes to networking and opengl code).
+
+The network interactions are found in the Client class in ***[`client.cpp`](https://github.com/Hopson97/open-builder/blob/master/src/client/network/client.cpp)**. This sends packets to the server (eg input, player position), and receives packets from the server (eg entity updates, chunk data).
+
+The Gameplay has this as a member, and they share the current **[`ClientState`](https://github.com/Hopson97/open-builder/blob/master/src/client/client_state.h)**.
 
 The **[`gl`](https://github.com/Hopson97/open-builder/tree/master/src/client/gl)** folder has abstractions around OpenGL objects such as vertex buffers, textures etc
 
