@@ -117,13 +117,16 @@ Go to `Linker > Input` and set the configuration mode to "Debug":
 
 Open `Additional Directories`, copy paste these into the text box
 
+```
 sfml-graphics-d.lib
 sfml-system-d.lib
 sfml-audio-d.lib
 sfml-window-d.lib
 sfml-network-d.lib
+```
 
  **Make sure they are on different lines** like this:
+
 ![Different Lines](https://i.imgur.com/4qPWoAp.png)
 Click Ok.
 
@@ -145,6 +148,7 @@ sfml-audio.lib
 sfml-window.lib
 sfml-network.lib
 ```
+
 After, it should look like this:
 ![Release](https://i.imgur.com/lIm0lpJ.png)
 
