@@ -61,10 +61,10 @@ Eg for `src`:
 
 1. Right click the `open-builder` solution in the solution explorer, and select `Properties` (The wrench symbol).
 2. This will open the `open-builder Property Pages`modal.
-3. Go to `Configuration Properties > General`
-4. Select `ISO C++17 Standard (std:c++17)` as the C++ Language Standard.
-5. Ensure that "All Configurations" is selected from the drop-down at the top of the modal.
-7. Click "Apply" (Leave the modal open though as it is needed for the next few steps)
+3. Ensure that "All Configurations" is selected from the drop-down at the top of the modal.
+4. Go to `Configuration Properties > General`
+5. Select `ISO C++17 Standard (std:c++17)` as the C++ Language Standard.
+6. Click "Apply" (Leave the modal open though as it is needed for the next few steps)
 
 ![enter image description here](https://i.imgur.com/n4UARgf.png)
 
