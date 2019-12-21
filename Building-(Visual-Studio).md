@@ -128,6 +128,7 @@ sfml-network-d.lib
  **Make sure they are on different lines** like this:
 
 ![Different Lines](https://i.imgur.com/4qPWoAp.png)
+
 Click Ok.
 
 After, it should look like this:
@@ -150,6 +151,7 @@ sfml-network.lib
 ```
 
 After, it should look like this:
+
 ![Release](https://i.imgur.com/lIm0lpJ.png)
 
 You may now press OK to close the modal.
