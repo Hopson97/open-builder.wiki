@@ -77,7 +77,8 @@ Eg for `src`:
 ![enter image description here](https://i.imgur.com/vfjxJC2.png)
 
 This will open up another window.
-In here, you'll need to add 3 include directories:
+
+In here, you'll need to add **4** include directories:
 
 1. Where you installed glm, add the`glm` folder itself (NOT the glm folder inside of it)
 2. Where you installed SFML, add the `include`folder
