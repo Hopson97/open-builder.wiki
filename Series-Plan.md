@@ -14,6 +14,7 @@ This is not a definitive list, but rather things to create for the videos, and s
 * Farming
 * Crafting?
 * Structure generation support
+* Menus and UI
 
 # Done
 
