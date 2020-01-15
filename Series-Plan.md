@@ -4,9 +4,6 @@ This is not a definitive list, but rather things to create for the videos, and s
 
 # To do
 
-* Breaking/ Removing blocks
-* Texture arrays or texture atlas (To allow multiple textures on a block)
-* Terrain generation/ "noise" 
 * Biomes
 * Health
 * Scripting engine integration
@@ -21,3 +18,6 @@ This is not a definitive list, but rather things to create for the videos, and s
 * Basic rendering
 * First person camera
 * Chunk rendering
+* Breaking/ Removing blocks
+* Texture arrays or texture atlas (To allow multiple textures on a block)
+* Terrain generation/ "noise" 
