@@ -72,11 +72,9 @@ Eg for `src`:
 1. Ensure that "All Configurations" is selected from the drop-down at the top of the modal.
 2. In the property pages, go to `C/C++ > General`, click the `Additional Include Directories` and click on the arrow, then click `<Edit>`
 
-![enter image description here](https://i.imgur.com/eX4mVuw.png)
-
 This will open up another window.
 
-In here, you'll need to add **6** include directories:
+In here, you'll need to add **4** include directories:
 
 1. Where you installed SFML, add the `include`folder
 2. The `deps`directory (Which is part of this project)
@@ -85,7 +83,7 @@ In here, you'll need to add **6** include directories:
 
 It should look like this:
 
-![Include Directories](https://i.imgur.com/OiLQdu6.png)
+![Include Directories](https://i.imgur.com/eX4mVuw.png)
 
 Click "OK".
 
