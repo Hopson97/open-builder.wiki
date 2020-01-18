@@ -78,16 +78,17 @@ Eg for `src`:
 
 This will open up another window.
 
-In here, you'll need to add **4** include directories:
+In here, you'll need to add **5** include directories:
 
 1. Where you installed glm, add the`glm` folder itself (NOT the glm folder inside of it)
 2. Where you installed SFML, add the `include`folder
 3. The `deps`directory (Which is part of this project)
-4. The `src/common`directory
+4. The `src\common`directory
+5. The `deps\lua\` directory
 
 It should look like this:
 
-![Include Directories](https://i.imgur.com/o1naWGk.png)
+![Include Directories](https://i.imgur.com/OiLQdu6.png)
 
 Click "OK".
 
