@@ -9,11 +9,9 @@ This article will talk you through a somewhat hacky way of doing it, but it will
 # The Guide
 
 ## Prerequisites
-Make sure you have these libraries downloaded somewhere on your machine. Remember where they are downloaded to.
+Make sure you have this librarydownloaded somewhere on your machine. Remember where it is downloaded to.
 
 https://www.sfml-dev.org/download/sfml/2.5.1/
-
-https://github.com/g-truc/glm/releases
 
 ## Step 1: Make an empty project
 
@@ -74,17 +72,16 @@ Eg for `src`:
 1. Ensure that "All Configurations" is selected from the drop-down at the top of the modal.
 2. In the property pages, go to `C/C++ > General`, click the `Additional Include Directories` and click on the arrow, then click `<Edit>`
 
-![enter image description here](https://i.imgur.com/vfjxJC2.png)
+![enter image description here](https://i.imgur.com/eX4mVuw.png)
 
 This will open up another window.
 
-In here, you'll need to add **5** include directories:
+In here, you'll need to add **6** include directories:
 
-1. Where you installed glm, add the`glm` folder itself (NOT the glm folder inside of it)
-2. Where you installed SFML, add the `include`folder
-3. The `deps`directory (Which is part of this project)
-4. The `src\common`directory
-5. The `deps\lua\` directory
+1. Where you installed SFML, add the `include`folder
+2. The `deps`directory (Which is part of this project)
+3. The `src\common`directory
+4. The `deps\lua\` directory
 
 It should look like this:
 
