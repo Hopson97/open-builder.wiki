@@ -13,14 +13,12 @@ Please use the links below:
 These are required for the project, and usually can be downloaded via your distributions
 
 ```sh
-sudo apt install libsfml-dev libglm-dev
+sudo apt install libsfml-dev
 ```
 
 If not, then you can download them from the website:
 
 [SFML Download](https://www.sfml-dev.org/download.php)
-
-[GLM Download](https://github.com/g-truc/glm/tags)
 
 ## Building
 
