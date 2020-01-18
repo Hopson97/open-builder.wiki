@@ -16,7 +16,7 @@ Please check the contribution guide if you wish to be a part of this project.
 
 You may also find this article useful in understanding how the project fits together:
 
-**[Project/ Code Structure](https://github.com/Hopson97/open-builder/wiki/Code-Structure)**
+**[Project/ Code Structure](https://github.com/Hopson97/open-builder/wiki/Project-Structure)**
 
 # Plan
 
