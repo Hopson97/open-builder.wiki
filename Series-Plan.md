@@ -4,16 +4,14 @@ This is not a definitive list, but rather things to create for the videos, and s
 
 # To do
 
-* Biomes
+
 * Health
-* Scripting engine integration
 * Mobs
 * Farming
 * Crafting?
 * Structure generation support
 * Menus and UI
 * Physics
-* Structure generation via the Lua
 
 # Maybe
 
@@ -27,3 +25,6 @@ This is not a definitive list, but rather things to create for the videos, and s
 * Breaking/ Removing blocks
 * Texture arrays or texture atlas (To allow multiple textures on a block)
 * Terrain generation/ "noise" 
+* Biomes
+* Scripting engine integration
+* Structure generation via the Lua
