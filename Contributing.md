@@ -14,10 +14,33 @@ To keep track of who is doing what, this project will use [GitHub Issues](https:
 
 ## Steps
 
-1. If an issue already exists, you can freely create a pull request for it.
+1. Go to the issues here https://github.com/Hopson97/open-builder/issues
 
-2. If it does not, then create a GitHub issue **[here](https://github.com/Hopson97/open-builder/issues/new)**, explaining the feature, refactor, bug fix etc you wish to do.
+2. Check to see if your bug fix/suggestion/improvement  exists
 
-3. When a pull request is created, please reference the issue.
+3. If it does exist:
 
-4. I'll take a look, do a quick review, and then probably merge it :)
+    1. Go to the issue and see if someone is already working on it
+    
+    2. Check the labels. If it has "For Video", then it means I am going to work on it for a video (However, feel free to comment on the issue to add suggestions etc)
+
+    3. If it doesn't have the "for video" label, and no one is working on it, then comment on the post to say you are going to work on that feature/fix/whatever.
+   
+    4. Fork repo, make a pull request etc :)
+
+4. If it does not exist:
+
+    1. Raise an issue here https://github.com/Hopson97/open-builder/issues/new and label it appropriately
+
+    2. Wait for me to check out your issue, this way I can see if it is for a video, or if it fits with the nature of the project.
+
+   3. If I comment on the issue and don't close it, and also don't add the "for video" label, then it is good to start working on
+
+    4. Comment on the post to say you are going to work on that feature/fix/whatever..
+   
+    5. Fork repo, make a pull request etc :)
+
+5. When making a PR, please reference the issue using the # number thing
+ 
+6. After a PR is made, I will do a code review to check its all good, and then merge it in
+
