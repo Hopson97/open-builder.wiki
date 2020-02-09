@@ -12,6 +12,9 @@ Most other things are probably fine though
 
 To keep track of who is doing what, this project will use [GitHub Issues](https://github.com/Hopson97/open-builder/issues)
 
+Contributing means a lot more than physically adding code to the project yourself, raising issues (link above) is a great way to suggest features for the game you'd like to see, and for someone to pickup and begin working on.
+
+
 ## Steps
 
 1. Go to the issues here https://github.com/Hopson97/open-builder/issues
