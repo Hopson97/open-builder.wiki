@@ -35,7 +35,7 @@ Contributing means a lot more than physically adding code to the project yoursel
 
     1. Raise an issue here https://github.com/Hopson97/open-builder/issues/new and label it appropriately
 
-    2. Wait for me to check out your issue, this way I can see if it is for a video, or if it fits with the nature of the project.
+    2. Wait for me to check out your issue, this way I can see if it is for a video, or if it fits with the nature of the project. (As I have plans for the project that are 🤐, not all feature requests will be appropriate)
 
    3. If I comment on the issue and don't close it, and also don't add the "for video" label, then it is good to start working on
 
