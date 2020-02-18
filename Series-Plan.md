@@ -4,6 +4,7 @@ This is not a definitive list, but rather things to create for the videos, and s
 
 # To do
 
+In no particular order
 
 * Health
 * Mobs
@@ -12,6 +13,7 @@ This is not a definitive list, but rather things to create for the videos, and s
 * Structure generation support
 * Menus and UI
 * Physics
+* Modding/ Plugins support
 
 # Maybe
 
