@@ -6,7 +6,7 @@ As they are for the series, I will not be accepting pull requests for them. For 
 
 **[Plan For The Series](https://github.com/Hopson97/open-builder/wiki/Series-Plan)**
 
-Most other things are probably fine though
+Most other things are probably fine though. 
 
 # Contributing
 
@@ -23,7 +23,7 @@ Contributing means a lot more than physically adding code to the project yoursel
 
 3. If it does exist:
 
-    1. Go to the issue and see if someone is already working on it
+    1. Go to the issue and see if someone is already working on it (Assignments)
     
     2. Check the labels. If it has "For Video", then it means I am going to work on it for a video (However, feel free to comment on the issue to add suggestions etc)
 
