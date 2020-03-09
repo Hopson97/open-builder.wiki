@@ -11,7 +11,6 @@ In no particular order
 * Farming
 * Crafting?
 * Structure generation support
-* Menus and UI
 * Physics
 * Modding/ Plugins support
 
@@ -30,3 +29,4 @@ In no particular order
 * Biomes
 * Scripting engine integration
 * Structure generation via the Lua
+* Menus and UI
